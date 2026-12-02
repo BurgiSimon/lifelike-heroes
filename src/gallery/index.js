@@ -2,8 +2,9 @@
 // it drifts by itself when the page is left alone, and the wheel, a drag or the arrow keys move it. The card under
 // the pointer (or the one with the keyboard's focus) is lit and gets a trace in its scene's own manner: grass that
 // parts, ripples, a pencilled line between stars, drops that run down the glass, a crystal's spectra on the wall,
-// starlings put up from where they sat. A chosen card opens into its scene. On a phone the cards are a strip that a
-// swipe moves from one to the next. Without this script the page is still seven links.
+// starlings put up from where they sat, wheels in mesh, paper boats set off downstream. A chosen card opens into its
+// scene. On a phone the cards are a strip that a swipe moves from one to the next. Without this script the page is
+// still eight links.
 import '../shared/base.css';
 import './style.css';
 import { soundPref } from '../shared/sound.js';
@@ -11,7 +12,7 @@ import { reducedMotion, finePointer, rnd } from '../shared/kit.js';
 
 const list = document.querySelector('.list');
 const rows = [...list.querySelectorAll('a')];            // one card per scene, as the page has them
-const ids = rows.map((a) => a.dataset.id);               // meadow, koi, stars, mist, light, roost, movement: the traces at the foot go by this order
+const ids = rows.map((a) => a.dataset.id);               // meadow, koi, stars, mist, light, roost, movement, brook: the traces at the foot go by this order
 const cards = [...rows];                                 // every card in the line; the endless line adds copies
 const phone = matchMedia('(max-width: 640px)');          // the phone layout: a strip that scrolls and snaps by itself
 const calm = reducedMotion();
@@ -38,6 +39,7 @@ const flecks = []; let fleckAt = null; let flecked = 0;  // spectra on the windo
 const SPECTRUM = ['226 72 72', '240 150 50', '236 212 80', '86 196 110', '70 150 240', '138 104 232'];   // red to violet, as glass spreads them
 const risen = []; let rosenAt = null; let rose = 0;      // starlings on the roost's card: where each went up from (u, v), which way it flies (s), when
 const gear = { x: 0, y: 0, on: false };                  // the wheels on the movement's card: where the larger one's arbor is (px of the card)
+const fleet = []; let boatAt = null; let boated = 0;     // paper boats on the brook's card: where each was set down (u, v), when, and its own sway (s)
 
 // ---- the lit card: the one under the pointer or the one with the keyboard's focus, whichever spoke last. On a
 // phone it is the card in the middle.
@@ -197,7 +199,7 @@ function draw(dt) {
   inked = false;
   if (calm || !finePointer()) return false;
   const k = lit ? ids.indexOf(lit.dataset.id) : -1;
-  if (k >= 0 && spot[k] !== lit) { spot[k] = lit; out[k] = 0; if (k === 1) ripples.length = 0; if (k === 2) lines.clear(); if (k === 3) runs.length = 0; if (k === 4) flecks.length = 0; if (k === 5) risen.length = 0; if (k === 6) gear.on = false; }   // on another card of its scene it starts over
+  if (k >= 0 && spot[k] !== lit) { spot[k] = lit; out[k] = 0; if (k === 1) ripples.length = 0; if (k === 2) lines.clear(); if (k === 3) runs.length = 0; if (k === 4) flecks.length = 0; if (k === 5) risen.length = 0; if (k === 6) gear.on = false; if (k === 7) fleet.length = 0; }   // on another card of its scene it starts over
   out.forEach((o, i) => { out[i] = o + ((k === i ? 1 : 0) - o) * (1 - Math.exp(-dt * 5)); });
   const box = spot.map((a) => a?.getBoundingClientRect());
   const within = (r) => { g.save(); g.beginPath(); g.roundRect(r.left, r.top, r.width, r.height, 14); g.clip(); };
@@ -356,6 +358,31 @@ function draw(dt) {
     g.strokeStyle = `rgb(${INK} / ${0.6 * out[6]})`; g.stroke(); g.restore();
   }
 
-  inked = k >= 0 || ripples.length > 0 || lines.size > 0 || runs.length > 0 || flecks.length > 0 || risen.length > 0 || out.some((o) => o > 0.01);
+  // Brook: wherever the pointer has been on the card, a paper boat is set down with a ring round it and rides off to
+  // the right and away, smaller as it goes; lit with no pointer on it, one sets off by itself now and then.
+  const brook = box[7];
+  if (brook && k === 7) {
+    if (inside(brook, ptr)) {
+      const at = { u: ptr.x - brook.left, v: ptr.y - brook.top };
+      if (!boatAt || Math.hypot(at.u - boatAt.u, at.v - boatAt.v) > 52) { boatAt = at; fleet.push({ ...at, t: clock, s: Math.random() }); }
+    } else if (clock - boated > 1.2) { boated = clock; fleet.push({ u: brook.width * (0.1 + 0.45 * Math.random()), v: brook.height * (0.55 + 0.35 * Math.random()), t: clock, s: Math.random() }); }
+  }
+  if (fleet.length) {
+    within(brook); g.lineWidth = 1.2;
+    for (let i = fleet.length; i--;) {
+      const b = fleet[i]; const age = (clock - b.t) / 3.2;
+      if (age >= 1) { fleet.splice(i, 1); continue; }
+      const fade = Math.min(1, age * 10) * (1 - age) ** 1.2; const s = 10 * (1 - 0.55 * age);
+      const x = brook.left + b.u + 130 * age * (1 - 0.3 * age); const y = brook.top + b.v - 34 * age + 1.4 * Math.sin((clock - b.t) * 3.1 + b.s * 6.28);
+      g.beginPath();   // the folded boat: a hull pointed at both ends, and its sail
+      g.moveTo(x - s, y - s * 0.42); g.lineTo(x + s, y - s * 0.42); g.lineTo(x + s * 0.62, y); g.lineTo(x - s * 0.62, y); g.closePath();
+      g.moveTo(x - s * 0.56, y - s * 0.42); g.lineTo(x, y - s * 1.2); g.lineTo(x + s * 0.56, y - s * 0.42);
+      g.strokeStyle = `rgb(${INK} / ${0.8 * fade})`; g.stroke();
+      if (age < 0.45) { g.beginPath(); g.ellipse(brook.left + b.u, brook.top + b.v, 6 + age * 110, 2 + age * 30, 0, 0, 6.2832); g.strokeStyle = `rgb(${INK} / ${0.4 * (1 - age / 0.45) ** 1.5})`; g.stroke(); }
+    }
+    g.lineWidth = 1; g.restore();
+  }
+
+  inked = k >= 0 || ripples.length > 0 || lines.size > 0 || runs.length > 0 || flecks.length > 0 || risen.length > 0 || fleet.length > 0 || out.some((o) => o > 0.01);
   return inked;
 }

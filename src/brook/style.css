@@ -1,0 +1,77 @@
+/* Brook hero — Lansen's home page. The canvas is the photograph; the DOM carries the words: the name in the top
+   left corner, the headline, the lede and the button centred in the morning's haze above the far meadow. */
+@import '@fontsource-variable/bodoni-moda/opsz-italic.css';
+
+.brk {
+  --brk-ink: #1d1c1a;
+  --brk-violet: #4b3fd8;
+  background: #d9dcda;
+  color: var(--brk-ink);
+  touch-action: pan-y pinch-zoom;   /* a scroll that starts on the scene stays a scroll; a sideways finger is the scene's */
+  -webkit-tap-highlight-color: transparent;
+  isolation: isolate;
+}
+
+.brk__canvas { opacity: 0; transition: opacity 1.2s var(--ease-out); pointer-events: none; }
+.brk.is-ready .brk__canvas { opacity: 1; }
+.brk.is-still .brk__canvas { transition: none; }
+
+/* The name: Lansen's mark (nine squares, a checkerboard in two violets) and the word. On a phone the page's menu
+   button has the corner, so the name steps right of it. */
+.brk__brand {
+  position: absolute; top: max(clamp(18px, 3.4vh, 34px), var(--safe-t)); left: var(--edge-l);
+  display: flex; align-items: center; gap: 10px;
+  font-size: clamp(1.15rem, 0.9rem + 0.6vw, 1.6rem); font-weight: 500; letter-spacing: -0.01em; pointer-events: none;
+}
+.brk__mark {
+  width: 0.95em; height: 0.95em; display: inline-block;
+  background: conic-gradient(var(--brk-violet) 25%, #8a82ef 0 50%, var(--brk-violet) 0 75%, #8a82ef 0) 0 0 / 66.7% 66.7%;
+  -webkit-mask: radial-gradient(circle, #000 0.17em, transparent 0.19em) 0 0 / 33.34% 33.34%;
+  mask: radial-gradient(circle, #000 0.17em, transparent 0.19em) 0 0 / 33.34% 33.34%;
+}
+@media (max-width: 640px), (orientation: landscape) and (max-height: 500px) { .brk__brand { left: calc(max(12px, var(--safe-l)) + 56px); top: max(22px, var(--safe-t) + 10px); } }
+
+/* The headline, the lede and the button: one centred column in the haze above the far treeline. The scene thickens
+   its mist behind them (index.js measures their lines). The headline lets the pointer through. */
+.brk__copy {
+  position: absolute; left: 0; right: 0; top: clamp(70px, 13.5vh, 170px);
+  display: grid; justify-items: center; gap: clamp(14px, 2.4vh, 26px);
+  padding: 0 var(--edge-r) 0 var(--edge-l); text-align: center; pointer-events: none;
+}
+.brk__title {
+  font-family: 'Bodoni Moda Variable', var(--font-serif); font-optical-sizing: auto; font-weight: 500;
+  font-size: clamp(2.6rem, 1.2rem + 4.6vw, 6.4rem); line-height: 0.98; letter-spacing: -0.035em; text-wrap: balance;
+}
+.brk__line { display: block; }
+.brk__line--accent { color: var(--brk-violet); }
+.brk__title em { font-style: italic; font-weight: 500; }
+.brk__lede { max-width: 30em; font-size: clamp(1rem, 0.86rem + 0.4vw, 1.3rem); line-height: 1.42; color: #2a2926; text-wrap: balance; }
+
+/* The keyboard path, and the one verb: it sets a paper boat on the brook. A violet pill, as Lansen's own. */
+.brk__cue {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px 0 26px; margin-top: 4px;
+  border: 1px solid rgb(255 255 255 / 0.18); border-radius: 12px;
+  background: linear-gradient(#5a4fe6, #3d31c9); color: #fff; font-size: 1.05rem; font-weight: 500;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.25) inset, 0 10px 26px -10px rgb(43 33 170 / 0.75);
+  pointer-events: auto; transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
+}
+.brk__cue svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s var(--ease-out); }
+@media (hover: hover) { .brk__cue:hover { box-shadow: 0 1px 0 rgb(255 255 255 / 0.25) inset, 0 14px 30px -10px rgb(43 33 170 / 0.85); } .brk__cue:hover svg { transform: translateX(3px); } }
+.brk__cue:focus-visible { outline: 2px solid var(--brk-violet); outline-offset: 3px; }
+
+/* A phone on its side: the column tightens so the button stays above the brook. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .brk__copy { top: max(14px, var(--safe-t)); gap: 8px; }
+  .brk__title { font-size: clamp(1.7rem, 9vh, 2.6rem); }
+  .brk__lede { display: none; }
+  .brk__cue { min-height: 44px; }
+}
+
+/* The text can be switched off (the text option): the brook alone. Hidden, not removed, so the layout holds. */
+.brk.is-bare .brk__brand, .brk.is-bare .brk__copy, .brk.is-bare .brk__cue { visibility: hidden; }
+
+/* No WebGL2, or the context is gone: the morning's haze over a band of meadow green, so the type still stands on it. */
+.brk.is-static { background: linear-gradient(#e7e8e6 0%, #dfe2e1 52%, #9aa58a 58%, #6f8a3f 62%, #4c6a26 100%); }
+.brk.is-static .brk__canvas, .brk.is-static .brk__cue { display: none; }
+
+@media (prefers-reduced-motion: reduce) { .brk__canvas, .brk__cue, .brk__cue svg { transition: none; } }
