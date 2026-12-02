@@ -1,14 +1,15 @@
 <h1 align="center">Lifelike Heroes</h1>
 
 <p align="center">
-  <b>Seven living scenes for the top of a website.<br>They look like photographs, and they react when you touch them.</b>
+  <b>Eight living scenes for the top of a website.<br>They look like photographs, and they react when you touch them.</b>
 </p>
 
 <p align="center">
   These are not videos. Each scene is drawn live in your browser, dozens of times a second,
   so the grass leans in the wind, the fish come when you feed them, the sky turns when you drag it,
   the mist on the window gives way under your hand, the afternoon sun throws a crystal's colours across the wall,
-  a clap sends a hundred starlings up off a rooftop sign, and a turn of the crown winds a watch that is keeping your own time.
+  a clap sends a hundred starlings up off a rooftop sign, a turn of the crown winds a watch that is keeping your own time,
+  and a paper boat set down on a meadow brook rides the current away into the morning mist.
 </p>
 
 <h3 align="center">
@@ -43,11 +44,11 @@
 
 <br>
 
-## Seven scenes to play with
+## Eight scenes to play with
 
 Free, nothing to install, no sign-up. Open a scene, then move your mouse over it and click.
 
-On a phone, tap to plant a flower, feed the koi, draw a constellation, send a raindrop down the glass, hang a crystal in the window, clap the starlings off their sign or wind the watch. Draw a finger sideways across a scene and it answers as it would to a hand: the grass parts, the koi come over, the sky turns, the mist wipes away, the curtain lifts, a falcon gives chase, the watch tilts under the light. Hold the phone either way up; the scene fills the screen.
+On a phone, tap to plant a flower, feed the koi, draw a constellation, send a raindrop down the glass, hang a crystal in the window, clap the starlings off their sign, wind the watch or launch a paper boat. Draw a finger sideways across a scene and it answers as it would to a hand: the grass parts, the koi come over, the sky turns, the mist wipes away, the curtain lifts, a falcon gives chase, the watch tilts under the light, the brook rings round your fingertip. Hold the phone either way up; the scene fills the screen.
 
 ### 1 &nbsp;·&nbsp; Meadow
 
@@ -176,10 +177,29 @@ The back of a hand-wound watch on a watchmaker's bench, under a macro lens. It i
 
 <br>
 
+### 8 &nbsp;·&nbsp; Brook
+
+<p>
+  <a href="https://burgisimon.github.io/lifelike-heroes/brook.html">
+    <img src="docs/readme/brook.jpg" width="100%" alt="A meadow brook on a misty summer morning, seen from its bank: it winds in from the bottom of the picture between drifts of violet Siberian iris and runs away into the mist on the far meadow, under a pale sky with a hazy sun over a dark wood's edge on the left; the headline Build quietly. Launch beautifully. stands in the haze above it">
+  </a>
+</p>
+
+The home page of a calm workspace for founders, as a photograph: a small brook in a wet meadow on a summer morning, seen from its bank. The sun is a pale disc in the haze above the wood, the mist still lies on the far meadow, and the Siberian irises are out along the water.
+
+- **Move the mouse over the meadow** and the irises and grass lean away from it. **Over the water,** it trails rings that ride off on the current.
+- **Click** to set a paper boat on the brook, at the stretch of water nearest where you clicked. It rides the current away, turning as it goes, and may catch among the irises at the bank and stay there. The **Start Building** button sets one off too. Launch more than eight and the oldest soaks through and goes under.
+- **Wait a moment** and the water runs on, the irises stir, and the mist drifts off the far meadow. Switch the sound on to hear the brook, and now and then a cuckoo across the valley.
+- **On a phone,** tap to launch a boat, and draw a finger sideways through the water or the flowers.
+
+**[Open the brook →](https://burgisimon.github.io/lifelike-heroes/brook.html)**
+
+<br>
+
 ## Why it looks real
 
-- **Real ingredients.** The sky over the meadow is a photographed sky. The pond floor is a 3D scan of river pebbles. The star chart draws about 27,000 real stars, each at its true position, brightness and colour, over NASA's map of the Milky Way. The city behind the rainy window is a photographed city, put out of focus the way a lens does it. The tea room's wall is a scan of real plaster, and its floor of real boards. The sky behind the starlings is a photographed sunset. The watch is lit by one photographed studio, mirrored in every bevel and screw.
-- **Real behaviour.** The ripples are worked out the way real water moves, and light bends through them onto the pebbles. Every grass blade leans with the wind on its own. The koi steer, come closer and take fright. Raindrops join, grow heavy, run and leave trails, and each one bends the city behind it like the small lens it is. On the tea room's wall every shadow is exactly as soft as the sun is wide, so the letters on the glass are soft and the leaves across the street softer; and a crystal's rainbows land where sunlight would really go through its facets. Each starling watches its seven nearest neighbours and nothing else, which is what was measured on the real flocks over Rome; the wheeling, and the dark wave when a falcon comes, are not animated. They come out of that rule. The watch's wheels have a real watch's tooth counts, so six steps a second at the escape wheel do add up to a minute at the next wheel and an hour at the one after.
+- **Real ingredients.** The sky over the meadow is a photographed sky. The pond floor is a 3D scan of river pebbles. The star chart draws about 27,000 real stars, each at its true position, brightness and colour, over NASA's map of the Milky Way. The city behind the rainy window is a photographed city, put out of focus the way a lens does it. The tea room's wall is a scan of real plaster, and its floor of real boards. The sky behind the starlings is a photographed sunset. The watch is lit by one photographed studio, mirrored in every bevel and screw. Behind the brook lie a real wood's edge, a real far meadow and a real hazy sky, all one photographed panorama, and the light on every iris is measured from it.
+- **Real behaviour.** The ripples are worked out the way real water moves, and light bends through them onto the pebbles. Every grass blade leans with the wind on its own. The koi steer, come closer and take fright. Raindrops join, grow heavy, run and leave trails, and each one bends the city behind it like the small lens it is. On the tea room's wall every shadow is exactly as soft as the sun is wide, so the letters on the glass are soft and the leaves across the street softer; and a crystal's rainbows land where sunlight would really go through its facets. Each starling watches its seven nearest neighbours and nothing else, which is what was measured on the real flocks over Rome; the wheeling, and the dark wave when a falcon comes, are not animated. They come out of that rule. The watch's wheels have a real watch's tooth counts, so six steps a second at the escape wheel do add up to a minute at the next wheel and an hour at the one after. The brook runs fastest in its middle and slowest at its banks, so a paper boat on it turns as it goes, is flung toward the outside of each bend, and sometimes catches there.
 - **A real camera's habits.** Soft focus on the grass closest to the lens, a glow around the sun, a little film grain, a macro lens's thin slice of focus on the watch. A lens does these things, so the scenes do too.
 
 ## Good to know
@@ -200,7 +220,7 @@ The back of a hand-wound watch on a watchmaker's bench, under a macro lens. It i
 
 Everything from here on is for developers.
 
-The first three scenes are re-creations of the 2D-canvas heroes *Meadow*, *Koi pond* and *Star chart* from [AwardComponents](https://github.com/BurgiSimon/AwardComponents), rebuilt in WebGL with one goal: photographs you can touch. Behaviour, options and accessibility of the originals are kept. *Misted window*, *Window light* and *Roost* were made for this project, to the same contract.
+The first three scenes are re-creations of the 2D-canvas heroes *Meadow*, *Koi pond* and *Star chart* from [AwardComponents](https://github.com/BurgiSimon/AwardComponents), rebuilt in WebGL with one goal: photographs you can touch. Behaviour, options and accessibility of the originals are kept. *Misted window*, *Window light*, *Roost*, *Movement* and *Brook* were made for this project, to the same contract.
 
 ### Built with
 
@@ -259,6 +279,13 @@ The first three scenes are re-creations of the 2D-canvas heroes *Meadow*, *Koi p
 - The headline is the DOM's own `<h1>`, turned into a field of distances from its outlines (`engrave.js`) and cut into the bridge: an engraving filled with lacquer. The works are laid out to leave the bridge plain under it.
 - The lens is the last step before the film: every pixel carries its height, and is blurred by how far that is from the plane of focus, which follows the pointer.
 
+**Brook** (`src/brook`)
+- Past the live field lies one photographed HDR panorama (Lilienstein, Saxony): the wood's edge, the far meadow and the hazy sky. A build script (`src/brook/tools/build-assets.mjs`) cuts the lens's window from it, stores it as the log of its light (so the dark wood and the bright haze both keep their gradations), and measures the light from it: where the hazy sun is, what it gives a card facing it, and the rest of the sky as nine spherical-harmonic terms. Every blade, petal and paper boat is lit by those and by nothing else.
+- The live field is planted for this one fixed lens: about 140,000 instanced grass blades, iris leaves, stems and the parts of each flower (three falls that arch out and droop, three standards, the style arms, or a bud still furled), each part riding its stem. Wind and a spring that follows the pointer bend them in the vertex shader. From 26 m out the field gives way to the panorama's own: everything there takes exactly the colour the panorama has in its direction, so the join cannot be seen.
+- The brook's course is a curve laid out for the frame (`terrain.js`); the banks are steep outside each bend and slope gently inside it. The water is a ribbon along it, shaded per pixel: ripples carried downstream at the speed of the water there (fastest mid-stream), the panorama mirrored in them, the near bank's dark reflection along the edges, the pebble bed seen through the water, the sun's glitter, and the reflections of the boats.
+- The paper boats are rules that draw nothing (`fleet.js`, which `scripts/fleet-check.mjs` steps in Node): the current, the eddies, the shear that turns a boat, the bend that flings it outward, the bank where it may catch. Two roe deer graze on the far meadow, each one card whose outline is worked out per pixel so its head can go down to the grass and come up; a boat's splash has them look up. A morning mist lies on the far meadow, thickest at the ground, drifting with the air.
+- The headline, the lede and the button are DOM, centred in the haze; the mist hangs a little thicker behind them where they cross the wood.
+
 ### Run it locally
 
 You need [Node.js](https://nodejs.org) 20.19+ or 22.12+.
@@ -306,19 +333,20 @@ hero.destroy();                // remove it and release its GPU resources
 | Window light | `breeze`, `reach`, `crystals`, `leaves`, `text`, `sound` | `hang`, `gust` |
 | Roost | `birds`, `reach`, `text`, `sound` | `clap`, `falcon` |
 | Movement | `tilt`, `stop`, `text`, `sound` | `wind` |
+| Brook | `flow`, `wind`, `mist`, `reach`, `cap`, `text`, `sound` | `launch` |
 
 `text: false` shows a scene on its own, without its headline, button and captions. On the demo pages the **Hide text** tab on the right edge does the same, and the **Options** tab beside it slides out a panel with a control for every other option and a button for every action.
 
-`sound: true` switches on a scene's sound: wind and the rustle of every flower coming up in the meadow, water and the plop of a pellet in the pond, a low chord and a bell for every star of a pinned constellation on the chart, rain on the pane and the small wet sounds of a drop letting go at the window, leaves outside the glass and the ring of each crystal as it is hung in the tea room, the chatter of starlings on their sign and the rush of their wings when a clap puts them up, the tick of the watch and the click of its ratchet under the crown. It is synthesised in the browser with Web Audio, so there are no audio files. It is off by default, and a browser only lets sound start from a click or a key press, so switch it on from one (otherwise it starts at the visitor's next click). On the demo pages that is the **Sound** tab, and the gallery has one switch for all six; the choice is remembered from page to page.
+`sound: true` switches on a scene's sound: wind and the rustle of every flower coming up in the meadow, water and the plop of a pellet in the pond, a low chord and a bell for every star of a pinned constellation on the chart, rain on the pane and the small wet sounds of a drop letting go at the window, leaves outside the glass and the ring of each crystal as it is hung in the tea room, the chatter of starlings on their sign and the rush of their wings when a clap puts them up, the tick of the watch and the click of its ratchet under the crown, the brook running over its stones and the paper and small splash of a boat being set on it. It is synthesised in the browser with Web Audio, so there are no audio files. It is off by default, and a browser only lets sound start from a click or a key press, so switch it on from one (otherwise it starts at the visitor's next click). On the demo pages that is the **Sound** tab, and the gallery has one switch for all of them; the choice is remembered from page to page.
 
 ### Project layout
 
 ```
 index.html                    gallery: an endless line of cards (wheel, drag or arrow keys), a click opens a card into its scene
-meadow.html, koi.html, stars.html, mist.html, light.html, roost.html, movement.html
+meadow.html, koi.html, stars.html, mist.html, light.html, roost.html, movement.html, brook.html
 src/
   shared/                     base styles, frame loop, quality governor, sound kit
-  meadow/  koi/  stars/  mist/  light/  roost/  movement/   one folder per scene
+  meadow/  koi/  stars/  mist/  light/  roost/  movement/  brook/   one folder per scene
   gallery/                    the gallery page
 public/assets/<scene>/        textures and data, each with a CREDITS.md
 public/video/                 the 22-second showcase video, served by the live site (its README loop is in docs/readme/)
@@ -329,9 +357,9 @@ scripts/                      screenshot and frame-rate tools and self-checks us
 
 ### Accessibility and performance
 
-- Headlines are real text, and each scene has a real button for its main action (sow, feed, pin, let a drop run, hang a crystal, clap, wind) with a status message for screen readers. The canvas itself is hidden from assistive technology.
+- Headlines are real text, and each scene has a real button for its main action (sow, feed, pin, let a drop run, hang a crystal, clap, wind, launch a boat) with a status message for screen readers. The canvas itself is hidden from assistive technology.
 - With `prefers-reduced-motion`, a scene renders one still frame and redraws only when you interact.
-- Hover effects are for mouse and pen only. A finger gets the tap and a sideways stroke (`stroke()` in `src/shared/kit.js`): it sows a row and parts the grass in the meadow, trails through the koi pond, wipes the misted window, is the breeze in the window light, the falcon over the roost and the hand that tilts the movement; on the star chart a sideways drag of its own turns the sky. A stroke that starts upright is always the page's scroll, and pinch-zoom stays the reader's (`touch-action: pan-y pinch-zoom`).
+- Hover effects are for mouse and pen only. A finger gets the tap and a sideways stroke (`stroke()` in `src/shared/kit.js`): it sows a row and parts the grass in the meadow, trails through the koi pond, wipes the misted window, is the breeze in the window light, the falcon over the roost, the hand that tilts the movement and a hand trailed in the brook; on the star chart a sideways drag of its own turns the sky. A stroke that starts upright is always the page's scroll, and pinch-zoom stays the reader's (`touch-action: pan-y pinch-zoom`).
 - Phones in both orientations: the pages are `viewport-fit=cover`, so the picture runs under a notch while the type, the buttons and the page chrome keep clear of it (`--safe-*` and `--edge-*` in `src/shared/base.css`). On a phone held sideways the hero takes the screen's height and the chrome folds into one menu button. Buttons are 44 px tall on a touch screen.
 - Without WebGL 2, or if the graphics context is lost, the headline remains on a static backdrop.
 - Rendering pauses when a scene is off screen or its tab is hidden.
@@ -356,9 +384,11 @@ All third-party material is public domain or under an open licence (CC0, SIL OFL
 | Roost | The flocking rule | M. Ballerini et al., [*Interaction ruling animal collective behavior depends on topological rather than metric distance*](https://doi.org/10.1073/pnas.0711437105), PNAS 2008 |
 | Movement | The studio: an HDR panorama, *Studio Small 09*, by Sergej Majboroda | [Poly Haven](https://polyhaven.com/a/studio_small_09) (CC0) |
 | Movement | Engraved letterforms | [Bodoni Moda](https://fontsource.org/fonts/bodoni-moda) by Owen Earl (SIL OFL 1.1) |
+| Brook | The wood, the far meadow and the sky: an HDR panorama, *Lilienstein*, by Andreas Mischok | [Poly Haven](https://polyhaven.com/a/lilienstein) (CC0) |
+| Brook | Pebble, mud and grass textures | [Poly Haven](https://polyhaven.com) (CC0) |
 | All scenes | Interface typefaces | [Mona Sans](https://github.com/github/mona-sans) by GitHub and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) by JetBrains (SIL OFL 1.1) |
 | All scenes | Rendering library | [three.js](https://threejs.org) (MIT) |
 
-See [`public/assets/meadow/CREDITS.md`](public/assets/meadow/CREDITS.md), [`public/assets/koi/CREDITS.md`](public/assets/koi/CREDITS.md), [`public/assets/stars/CREDITS.md`](public/assets/stars/CREDITS.md), [`public/assets/mist/CREDITS.md`](public/assets/mist/CREDITS.md) [`public/assets/light/CREDITS.md`](public/assets/light/CREDITS.md), [`public/assets/roost/CREDITS.md`](public/assets/roost/CREDITS.md) and [`public/assets/movement/CREDITS.md`](public/assets/movement/CREDITS.md).
+See [`public/assets/meadow/CREDITS.md`](public/assets/meadow/CREDITS.md), [`public/assets/koi/CREDITS.md`](public/assets/koi/CREDITS.md), [`public/assets/stars/CREDITS.md`](public/assets/stars/CREDITS.md), [`public/assets/mist/CREDITS.md`](public/assets/mist/CREDITS.md) [`public/assets/light/CREDITS.md`](public/assets/light/CREDITS.md), [`public/assets/roost/CREDITS.md`](public/assets/roost/CREDITS.md), [`public/assets/movement/CREDITS.md`](public/assets/movement/CREDITS.md) and [`public/assets/brook/CREDITS.md`](public/assets/brook/CREDITS.md).
 
 This repository does not include a licence for its own code yet. Please open an issue if you would like to reuse it.

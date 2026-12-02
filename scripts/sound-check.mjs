@@ -16,6 +16,7 @@ const SCENES = {
   light: { room: 1.4, voices: { hang: (v) => v.hang(0.2, 1), tap: (v) => v.tap(-0.3, 0.3), rush: (v) => v.rush(0.4), rustle: (v) => v.rustle(0.1, 500) }, actions: ['hang', 'gust'] },
   roost: { room: 2.2, voices: { clap: (v) => v.clap(0.1), lift: (v) => v.lift(-0.2, 80), land: (v) => v.land(0.3), wave: (v) => v.wave(-0.4), chatter: (v) => v.chatter(0.2) }, actions: ['clap', 'falcon'] },
   movement: { room: 0.9, voices: { tick: (v) => v.tick(0, 0, 0.7), click: (v) => v.click(3, -0.4), crown: (v) => v.crown(-0.4), stop: (v) => v.stop(-0.4) }, actions: ['wind'] },
+  brook: { room: 2.2, bed: (v) => v.air(1, 1, 0), voices: { launch: (v) => v.launch(0.2, 0.3), bump: (v) => v.bump(-0.3), lodge: (v) => v.lodge(0.4), brush: (v) => v.air(1, 1, 2) }, actions: ['launch'] },
 };
 const dB = (x) => (20 * Math.log10(Math.max(x, 1e-9))).toFixed(1);
 const problems = []; const check = (ok, what) => { if (!ok) { problems.push(what); console.log(`  NOT OK: ${what}`); } };   // every level is printed before anything fails
